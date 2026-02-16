@@ -1,0 +1,133 @@
+/* BODY BACKGROUND */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("images/sitebg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* DARK OVERLAY */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.88);
+    z-index: -1;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: rgba(0,0,0,0.95);
+    position: fixed;
+    border-right: 2px solid red;
+}
+
+.sidebar h2 {
+    color: red;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: gray;
+    padding: 12px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: red;
+    color: white;
+}
+
+/* MAIN AREA */
+
+.main {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* HEADER */
+
+.header {
+    border-bottom: 2px solid red;
+    padding-bottom: 10px;
+}
+
+/* GRID */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+
+.card {
+    background: rgba(20,20,20,0.95);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px red;
+}
+
+/* IMAGE */
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+
+.card-content {
+    padding: 15px;
+}
+
+.title {
+    color: red;
+    font-size: 18px;
+}
+
+.status {
+    color: #00ffcc;
+}
+
+/* BUTTON */
+
+.button {
+    background: red;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background: darkred;
+}
+
+/* CASE PAGE IMAGE */
+
+.case-image {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
